@@ -1,0 +1,5 @@
+site_name: "Imagefake AI Image Pre-Check Notes"
+nav:
+  - Overview: index.md
+theme:
+  name: readthedocs
